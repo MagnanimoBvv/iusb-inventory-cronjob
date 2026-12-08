@@ -114,7 +114,7 @@ const skus = {
     "BEB010-SIN-NE": "TEC159-NE",
     "BEB009-SIN-NE": "TEC158-NE",
     // "BEB008-SIN-PL": "", // Termo Silver descontinuado
-    "BAN030-SIN-NE": "TEC193-NE",
+    // "BAN030-SIN-NE": "TEC193-NE", // Power Bank Magnético inventario desactualizado
     "BAN029-SIN-NE": "TEC176-NE",
     "BAN028-SIN-NE": "TEC175-NE",
     "BAN026-SIN-NE": "TEC147-NE",
